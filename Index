@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class = "container"
+         <h1> LIM_BIOGRAPHY <h1>
+         <h2> A short Introduction about my self</h2>
+         <h1>
+         <!----IMAGE-->
+         <img src="images/download.jpg" alt="LIM PICTURE" 
+         width="300" height="400">
+         
+         <!----ABOUT ME-->
+         <div>About me</h2>
+         <p>Hello! My name is Majha, I’m 20 and taking up Bachelor of Science in Information Technology (BSIT) at the University of Mindanao. My goal is to become a full-stack developer, 
+            and I’m passionate about learning new technologies and building useful projects.</p>
+            
+            <hr>
+         </div>
+
+         <!----Hobbies--->
+         <div>
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Reading</li>
+                <li>Movie Marathons</li>
+                <li>Baking</li>
+            </ul>
+            <hr>
+
+        </div>
+        
+        <!----Daily Routine-->
+        <div>
+            <h2>Daily Routine</h2>
+            <ol>
+                <li>7:00 AM – Wake up and morning routine</li>
+                <li>8:00 AM – Attend online or face-to-face classes</li>
+                <li>11:00 AM – Study lessons and review notes</li>
+                <li>1:00 PM – Work on assignments and projects</li>
+                <li>3:00 PM – Practice coding or watch programming tutorials</li>
+                <li>5:00 PM – Reading (hobby)</li>
+                <li>7:00 PM – Watching movie marathons (hobby)</li>
+                <li>9:00 PM – Baking (hobby)</li>
+                <li>10:00 PM – Plan tasks for the next day</li>
+                <li>10:30 PM – Sleep</li>
+            </ol>
+            <hr>
+        </div>
+        <!----QOUTE-->
+        <div>
+            <h2>Favorite Qoute</h2>
+            <blockquote>
+                 "身在无间，心在桃源- Shēn zài wú jiàn, xīn zài táo yuán - Body in abyss, heart in paradise"
+                 - Heaven's Official Blessing (Tiān Guān Cì Fú) by Mò Xiāng Tóng Xiù
+            </blockquote>
+            <hr>
+        </div>
+        <!----CONTACT INFORMATION-->
+        <div>   
+        <h2>Contact Information</h2>
+        <p>You can find my Github Here:</p>
+        
+        <p class="center">
+            <a href="https://github.com/mlim557848-coder">GitHub Profile</a>
+
+        </p>    
+        </div>  
+</body>
+</html>
